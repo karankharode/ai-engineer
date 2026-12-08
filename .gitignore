@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# raw data: public pages and job posts are copyrighted, so only labels and URL lists are committed
+projects/*/data/raw/
+projects/*/data/cache/
+*.sqlite
+*.db
+
+# local results that are too big or too noisy
+projects/*/results/tmp/
+
+# editors and macOS
+.DS_Store
+.idea/
+.vscode/
